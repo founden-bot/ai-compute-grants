@@ -72,4 +72,4 @@ What decides whether you fit, and the well-known programmes that are closed or n
 
 Something changed, or a programme is missing? Open an issue with the link to its official page.
 
-Kept by [Eleven](https://eleven.founden.co), one room near Amsterdam Central for eleven people at the frontier of AI.
+Kept by [Eleven](https://eleven.founden.co), one room in Amsterdam for founders and scientists at the frontier of AI.
